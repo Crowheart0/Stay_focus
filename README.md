@@ -109,6 +109,10 @@ create_desktop_shortcut.ps1 # Windows 桌面快捷方式创建脚本
 README.md / README.en.md    # 中文 / English 文档
 ```
 
+## 许可证
+
+[MIT](LICENSE) © 2026 Crowheart0
+
 ## 合盖设置（想让合盖后机器继续干活）
 
 程序无法阻止系统睡眠。Windows 下两步（图形界面等价操作：控制面板 > 电源选项 > 选择关闭盖子的功能）：

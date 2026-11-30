@@ -90,3 +90,7 @@ README.md / README.en.md    # 中文 / English documentation
 ```
 
 See `README.md` for the full Chinese documentation.
+
+## License
+
+[MIT](LICENSE) © 2026 Crowheart0
