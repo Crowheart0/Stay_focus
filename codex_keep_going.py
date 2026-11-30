@@ -695,6 +695,7 @@ def main(argv=None):
             wait_s = min(args.poll_minutes, 5.0) * 60
             log_line(state_dir, "关闭桌面应用中该会话（或退出桌面应用）后会自动继续；"
                                 f"每 {wait_s/60:.1f} 分钟重试一次")
+            log_line(state_dir, "锁释放后会自动开工：额度已恢复则立即开始；额度未恢复则转入等待重置流程")
             if sleep_or_stop(wait_s, args.stop_file):
                 log_line(state_dir, "等待期间收到停止请求，退出")
                 return 0

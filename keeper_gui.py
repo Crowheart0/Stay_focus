@@ -613,6 +613,7 @@ class KeeperApp:
                 st = json.load(f)
             kind = st.get("last_kind")
             label = {"limit": "等待限额重置", "network": "网络重试中",
+                     "locked": "等待会话锁释放",
                      "success": "回合进行中", "other": "遇到错误"}.get(kind, "运行中")
             self.status_var.set(f"{label} · 已续跑 {st.get('cycles', 0)} 轮")
         except (OSError, ValueError):
