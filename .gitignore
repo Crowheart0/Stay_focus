@@ -1,0 +1,12 @@
+# 运行时状态与日志（每台机器本地生成，不入库）
+.codex-keeper/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# mock 测试证据文件
+mock_state.txt
+
+# 临时文件
+*.tmp
